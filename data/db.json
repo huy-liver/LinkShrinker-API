@@ -1,0 +1,29 @@
+{
+  "users": [],
+  "urls": [
+    {
+      "id": "1774510056604xp47h",
+      "originalUrl": "https://www.google.com",
+      "shortCode": "LMpLQz",
+      "clicks": 2,
+      "userId": null,
+      "createdAt": "2026-03-26T07:27:36.604Z"
+    },
+    {
+      "id": "1774511048093kw16l",
+      "originalUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "shortCode": "XQOWAw",
+      "clicks": 2,
+      "userId": null,
+      "createdAt": "2026-03-26T07:44:08.093Z"
+    },
+    {
+      "id": "1774511233761zj2n1",
+      "originalUrl": "https://www.youtube.com/watch?v=mNw4sOQ_t7E&list=RDmNw4sOQ_t7E&start_radio=1",
+      "shortCode": "M1IrNT",
+      "clicks": 1,
+      "userId": null,
+      "createdAt": "2026-03-26T07:47:13.761Z"
+    }
+  ]
+}
